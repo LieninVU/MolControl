@@ -1,0 +1,30 @@
+.header-navbar {
+  height: 60px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.header-navbar .navbar-brand {
+  font-weight: bold;
+  color: #fff !important;
+}
+
+.header-navbar .nav-link {
+  color: #ddd !important;
+  transition: color 0.3s;
+}
+
+.header-navbar .nav-link:hover {
+  color: #fff !important;
+}
+
+.points-display {
+  margin-right: 15px;
+  display: flex;
+  align-items: center;
+}
+
+.points-text {
+  color: #28a745;
+  font-weight: bold;
+  font-size: 1.1rem;
+}
